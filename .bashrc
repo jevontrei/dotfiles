@@ -121,8 +121,17 @@ eval "$(zoxide init bash)"
 
 alias l="eza -lha"
 alias l2="eza -lha --tree --level=2"
+alias l3="eza -lha --tree --level=3"
+alias l4="eza -lha --tree --level=4"
 alias c="clear"
+alias p=pwd
 alias bat="batcat"
+alias up="cd .."
+alias up2="cd ../.."
+alias up3="cd ../../.."
+alias up4="cd ../../../.."
+alias dotfiles="code ~/repos/dotfiles"
+alias linkskills="chmod +x $HOME/repos/skills/symlink.sh && $HOME/repos/skills/symlink.sh"
 
 export PATH="$HOME/.local/bin:$PATH"
 
